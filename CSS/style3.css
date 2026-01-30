@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+section {
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.arbre1 {
+    background-image: url(../img/arbre1.jpg);
+
+}
+
+.arbre2 {
+    background-image: url(../img/arbre2.jpg);
+
+}
+
+.arbre3 {
+    background-image: url(../img/arbre3.jpg);
+
+}
+
+.arbre4 {
+    background-image: url(../img/arbre4.jpg);
+
+}
+
+.arbre5 {
+    background-image: url(../img/arbre5.jpg);
+
+}

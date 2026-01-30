@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Images pour le web
+-JPEG - JPG-> format compressé pour réduire le poids des images
+-PNG -> gère la transparence - souvent assez lourd
+-GIF -> pour les petites animations
+-SVG -> format vectoriel -> très leger
+- webp -> format de derniere generation. Le format le plus optimisé pour le web.
+
+Poids max -> 300ko pour les grandes images-> 100ko
+
+Résolution -> 72 dpi pour le web (300 dpi pour le print)
+Profil colorimétrique -> RVB
+
+-> 2 possibilités de mettre une image sur un site
+1/ html : utiliser la balise img -> référencé par Google
+2/ CSS : photo en fond ->  non référencé*/
+
+body {
+    height: 100vh;
+    /* 100% de la hauteur de la fenetre du navigateur  */
+    background-image: url(../img/fond_montagne.jpg);
+
+    background-repeat: no-repeat;
+    /* Inserer l'image avec son url/ son chemin */
+
+    background-size: cover;
+    /* Cover permet de couvrir tout l'espace disponible */
+
+    background-position: center;
+    /* Position de l'image dans le bloc */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Permet de center en hauteur et en largeur le contenu */
+}
+
+.cadre {
+    background-color: rgba(red, green, blue, alpha);
+    max-width: 50rem;
+    padding: 1ren 4rem;
+    border-radius: 1rem;
+    box-shadow: 7px -5px 16px 21px rgba(red, green, blue, alpha);
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #333;
+    font-size: 4rem;
+}
